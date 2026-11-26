@@ -12,7 +12,7 @@ No dependencies, no API key, cursor paging, every language, CSV/JSONL output.
 ```bash
 pip install git+https://github.com/OlsOls4/steam-reviews-py
 ```
-Python 3.9+, standard library only. Or just copy `steam_reviews/client.py` into your project.
+Python 3.10+, standard library only. Or just copy `steam_reviews/client.py` into your project.
 
 ## Command line
 
